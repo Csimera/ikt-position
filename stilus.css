@@ -1,0 +1,142 @@
+* {
+    box-sizing: border-box;
+}
+
+.card img{
+    max-width: 100%;
+}
+
+body {
+    margin: 0;
+}
+
+main {
+    max-width: 1000px;
+    width: 80%;
+    margin: auto;
+    background-color: bisque;
+    padding: 10px;
+}
+
+nav {
+    background-color: rgb(0, 0, 0);
+}
+
+nav ul {
+    display: grid;
+    grid-template-columns: 100px 100px;
+    list-style-type: none;
+    gap: 3px;
+    padding: 0px;
+}
+
+nav ul li {
+    background-color: blueviolet;
+    text-align: center;
+    padding: 5px 10px;
+}
+
+nav ul a {
+    text-decoration: none;
+    color: whitesmoke;
+}
+
+nav ul li:hover {
+    background-color: indianred;
+}
+
+header {
+    padding: 50px 0 0 0;
+}
+
+.card {
+    max-width: 500px;
+    margin: auto;
+    background-color: whitesmoke;
+    border: 5px solid grey;
+    border-radius: 3px;
+    text-align: center;
+    position:relative;
+}
+
+.card img {
+    border-bottom: 5px solid black;
+}
+
+/*position*/
+
+nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+}
+
+#elso {
+    border: 1px solid brown;
+    padding: 10px;
+    position: relative; /* amihez képest akarom absoluttal elhelyezni az elemet, arra kell ráírni a position relativeot*/
+}
+
+#elso span {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    color: red;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.kosar {
+    text-align: right;
+    position: relative;
+    font-size: 30px;
+    padding: 20px 20px 10px 0px;
+}
+
+#szam {
+    background-color: red;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 2px;
+    border: 1px solid red;
+    border-radius: 20px;
+    position: absolute;
+    right: 10px;
+    top: 10px;
+}
+
+.card #szoveg{
+    background-color: lightskyblue;
+    border: 5px solid lightskyblue;
+    border-radius: 15px;
+    position: absolute;
+    right: 10px;
+    top: 5px;
+}
+
+.cica{
+    width: fit-content;
+    position: relative;
+}
+
+.cica img:nth-child(1){
+    position: absolute;
+    bottom: 50px;
+    right: 150px;
+    z-index: 20;
+}
+
+.cica img:nth-child(2){
+    position: absolute;
+    z-index: 10;
+}
+
+.cica img:last-child{
+    position:absolute
+
+}
